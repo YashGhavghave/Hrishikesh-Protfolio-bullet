@@ -1,0 +1,136 @@
+.narrative-beat {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  z-index: 10;
+  padding: 15vh 10vw;
+}
+
+.text-content {
+  max-width: 600px;
+  width: 100%;
+}
+
+.text-content.align-center {
+  margin: 0 auto;
+  text-align: center;
+}
+
+.text-content.align-left {
+  margin-right: auto;
+  text-align: left;
+}
+
+.text-content.align-right {
+  margin-left: auto;
+  text-align: right;
+}
+
+.headline {
+  font-family: var(--font-heading);
+  font-size: 4rem;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0.7) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subtitle {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  color: var(--accent-secondary);
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+.supporting-text p {
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  color: var(--text-body);
+  font-weight: 400;
+}
+
+.tech-labels {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.align-left .tech-labels {
+  align-items: flex-start;
+}
+
+.align-right .tech-labels {
+  align-items: flex-end;
+}
+
+.align-center .tech-labels {
+  align-items: center;
+}
+
+.tech-label-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.tech-label-item .line {
+  width: 40px;
+  height: 1px;
+  background: linear-gradient(90deg, var(--accent-primary), var(--accent-secondary));
+  opacity: 0.8;
+}
+
+.cta-container {
+  margin-top: 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.align-center .cta-container {
+  align-items: center;
+}
+
+.align-left .cta-container {
+  align-items: flex-start;
+}
+
+.align-right .cta-container {
+  align-items: flex-end;
+}
+
+.btn-secondary {
+  color: var(--text-body);
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.btn-secondary:hover {
+  color: #fff;
+}
+
+.micro-copy {
+  font-size: 12px;
+  color: rgba(255,255,255,0.4);
+  margin-top: 1rem;
+}
+
+@media (max-width: 768px) {
+  .headline {
+    font-size: 2.5rem;
+  }
+  .narrative-beat {
+    padding: 0 24px;
+  }
+}

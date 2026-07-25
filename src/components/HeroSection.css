@@ -1,0 +1,155 @@
+.hero-section {
+  position: relative;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  overflow: hidden;
+}
+
+.hero-aura {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 70vw;
+  height: 70vw;
+  background: radial-gradient(circle, rgba(0, 214, 255, 0.12) 0%, transparent 60%);
+  z-index: 1;
+  pointer-events: none;
+  animation: pulse-aura 4s ease-in-out infinite alternate;
+}
+
+@keyframes pulse-aura {
+  0% { opacity: 0.6; transform: translate(-50%, -50%) scale(0.9); }
+  100% { opacity: 1; transform: translate(-50%, -50%) scale(1.1); }
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Center everything */
+  gap: 1.5rem;
+}
+
+.hero-title {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Center RATHOD under HRUSHIKESH */
+  text-align: center;
+  line-height: 1.1; /* Give a tiny bit of breathing room vertically */
+  letter-spacing: 0.03em; /* Positive spacing to prevent R and K from colliding with H and I */
+  margin: 0;
+  animation: title-reveal 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes title-reveal {
+  0% { opacity: 0; transform: translateY(40px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.hero-first {
+  font-family: var(--font-heading);
+  font-size: clamp(4rem, 11vw, 10rem);
+  font-weight: 900;
+  color: transparent;
+  -webkit-text-stroke: 2px rgba(255, 255, 255, 0.4);
+  text-shadow: 0 0 30px rgba(255, 255, 255, 0.1); 
+  text-transform: uppercase;
+  position: relative;
+  z-index: 2;
+  margin-bottom: 0; /* Removed negative overlap */
+}
+
+.hero-last {
+  font-family: var(--font-heading);
+  font-size: clamp(4rem, 11vw, 10rem);
+  font-weight: 900;
+  background: linear-gradient(180deg, #fff 0%, rgba(255, 255, 255, 0.3) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-transform: uppercase;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-subtitle {
+  font-family: var(--font-mono);
+  font-size: clamp(0.9rem, 1.5vw, 1.25rem);
+  background: linear-gradient(180deg, #fff 0%, rgba(255, 255, 255, 0.3) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  margin-top: 1rem;
+  opacity: 0;
+  align-self: center; /* Center align to match the name */
+  animation: subtitle-reveal 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  animation-delay: 0.8s;
+}
+
+@keyframes subtitle-reveal {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.scroll-indicator {
+  position: absolute;
+  bottom: 8vh;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  z-index: 2;
+  opacity: 0.8;
+}
+
+.scroll-text {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.scroll-line {
+  width: 1px;
+  height: 60px;
+  background: rgba(255, 255, 255, 0.15);
+  position: relative;
+  overflow: hidden;
+}
+
+.scroll-dot {
+  width: 100%;
+  height: 20px;
+  background: var(--accent-primary);
+  position: absolute;
+  top: -20px;
+  animation: scroll-drop 2s cubic-bezier(0.77, 0, 0.175, 1) infinite;
+  box-shadow: 0 0 10px var(--accent-primary);
+}
+
+@keyframes scroll-drop {
+  0% { top: -20px; opacity: 1;}
+  80% { top: 60px; opacity: 1;}
+  100% { top: 60px; opacity: 0;}
+}
+
+@media (max-width: 768px) {
+  .hero-first {
+    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.3);
+  }
+  .scroll-indicator {
+    bottom: 5vh;
+  }
+}
