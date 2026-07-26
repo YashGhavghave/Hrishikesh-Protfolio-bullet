@@ -16,8 +16,8 @@ export default function PremiumFooter() {
         
         <div className="footer-bottom">
           <div className="social-links">
-            <a href="#" className="social-link">LinkedIn</a>
-            <a href="#" className="social-link">GitHub</a>
+            <a href="https://www.linkedin.com/in/hrushikesh-rathod-613b59424?" className="social-link">LinkedIn</a>
+            <a href="https://github.com/hrushikeshRathod-git" className="social-link">GitHub</a>
             <a href="#" className="social-link">Resume</a>
           </div>
           

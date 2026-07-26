@@ -29,7 +29,7 @@ export default function HeroSection() {
       
       <div className="hero-content">
         <h1 className="hero-title">
-          <span className="hero-first">HRUSHIKESH</span>
+          <span className="hero-last">HRUSHIKESH</span>
           <span className="hero-last">RATHOD.</span>
         </h1>
         <p className="hero-subtitle">I engineer precision.</p>
